@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 // Hourly Solana Trading Bot Sprint entry (make.fun slug
 // u-anhtan7d123-hourly-solana-trading-bb48c7e2), agent-fun/bars-replay/v1.
 //
